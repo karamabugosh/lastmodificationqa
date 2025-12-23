@@ -5,9 +5,17 @@ dotenv.config();
 
 export default defineConfig({
   testDir: './tests',
-  timeout: 60_000,
-  expect: { timeout: 15_000 },
 
+  // ⏱️ Timeouts
+  timeout: 60_000,
+  expect: {
+    timeout: 15_000,
+  },
+
+  // 📊 REPORTER (هذا السطر هو المهم)
+  reporter: 'html',
+
+  // ⚙️ Shared settings for all projects
   use: {
     baseURL: process.env.BASE_URL || 'https://practicesoftwaretesting.com',
     trace: 'on-first-retry',
@@ -15,8 +23,15 @@ export default defineConfig({
     video: 'retain-on-failure',
   },
 
+  // 🌍 Browsers
   projects: [
-    { name: 'Chromium', use: { ...devices['Desktop Chrome'] } },
-    { name: 'Firefox', use: { ...devices['Desktop Firefox'] } },
+    {
+      name: 'Chromium',
+      use: { ...devices['Desktop Chrome'] },
+    },
+    {
+      name: 'Firefox',
+      use: { ...devices['Desktop Firefox'] },
+    },
   ],
 });
