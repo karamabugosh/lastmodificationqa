@@ -31,17 +31,17 @@ export class LoginPage {
     await this.submit.click();
   }
 
-  // ❌ Invalid login
+  
   async expectInvalidLoginMessage() {
     await expect(this.errorAlert).toBeVisible({ timeout: 15000 });
   }
 
-  // ✅ Valid login (مضمون)
+ 
   async expectLoginSuccess() {
-    // تأكد ما في رسالة خطأ
+    
     await expect(this.errorAlert).toHaveCount(0);
 
-    // المستخدم ما ظلّ على صفحة اللوجين
+    
     await expect(this.page).not.toHaveURL(/auth\/login/i, {
       timeout: 15000,
     });

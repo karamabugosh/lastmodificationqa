@@ -6,16 +6,16 @@ dotenv.config();
 export default defineConfig({
   testDir: './tests',
 
-  // ⏱️ Timeouts
+  
   timeout: 60_000,
   expect: {
     timeout: 15_000,
   },
 
-  // 📊 REPORTER (هذا السطر هو المهم)
+ 
   reporter: 'html',
 
-  // ⚙️ Shared settings for all projects
+ 
   use: {
     baseURL: process.env.BASE_URL || 'https://practicesoftwaretesting.com',
     trace: 'on-first-retry',
