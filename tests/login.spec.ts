@@ -13,7 +13,7 @@ test.describe('Login Feature', () => {
   });
 
   test('Valid login works using .env credentials', async ({ page }) => {
-    // حماية: تأكد إن القيم مقروءة
+    
     expect(process.env.EMAIL, 'EMAIL is missing from .env').toBeTruthy();
     expect(process.env.PASSWORD, 'PASSWORD is missing from .env').toBeTruthy();
 

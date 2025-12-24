@@ -86,7 +86,8 @@ export class ProductsPage {
       const addVisible = await addBtn.isVisible().catch(() => false);
       const addEnabled = addVisible ? await addBtn.isEnabled().catch(() => false) : false;
 
-      // ✅ إذا المنتج متوفر وزر الإضافة شغال → خلاص هذا اللي بدنا إياه
+      
+      
       if (!outOfStock && addVisible && addEnabled) {
         return productName;
       }

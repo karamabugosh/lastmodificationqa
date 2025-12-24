@@ -23,7 +23,7 @@ export default defineConfig({
     video: 'retain-on-failure',
   },
 
-  // 🌍 Browsers
+  
   projects: [
     {
       name: 'Chromium',
